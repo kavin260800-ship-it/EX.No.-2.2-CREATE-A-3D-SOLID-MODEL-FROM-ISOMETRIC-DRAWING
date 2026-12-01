@@ -92,7 +92,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.	Click once to begin placing the CIRCLE.
 4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
 5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+6.	Click Finish Sketch after completing...
 
 ## STEP-14:  Extrude CIRCLE 
 1.	Select Extrude.
@@ -105,6 +105,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:<img width="883" height="715" alt="image" src="https://github.com/user-attachments/assets/21367855-6e13-4637-b80d-8f1df6038bbc" />
+
 
 
 ## RESULT: 
